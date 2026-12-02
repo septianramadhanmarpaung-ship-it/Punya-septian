@@ -111,19 +111,5 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // COMMENT FORM PLACEHOLDER
-  // Form will be connected to a shared database later.
-  // Do not store visitor comments in localStorage.
-  const commentForm = document.getElementById("commentForm");
-
-  if (commentForm) {
-    commentForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-
-      alert(
-        "Fitur komentar sedang dipersiapkan. Silakan kembali setelah fitur ini aktif."
-      );
-    });
-  }
-
+ 
 });
