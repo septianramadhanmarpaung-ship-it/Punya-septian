@@ -377,60 +377,40 @@
       </div>
     </section>
 
-    <!-- COMMENTS -->
-    <section class="section comments-section" id="komentar">
-      <div class="container comments-container">
-        <div class="section-heading centered reveal">
-          <span class="eyebrow">RUANG DISKUSI</span>
-          <h2>Ada pertanyaan atau pendapat?</h2>
-          <p>
-            Ruang diskusi untuk berbagi pertanyaan dan pengalaman
-            seputar pendidikan.
-          </p>
-        </div>
+    
+<!-- COMMENTS -->
+<section class="section comments-section" id="komentar">
+  <div class="container comments-container">
+    <div class="section-heading centered reveal">
+      <span class="eyebrow">RUANG DISKUSI</span>
+      <h2>Ada pertanyaan atau pendapat?</h2>
+      <p>
+        Ruang diskusi untuk berbagi pertanyaan dan pengalaman
+        seputar pendidikan.
+      </p>
+    </div>
 
-        <div class="comment-panel reveal">
-          <form id="commentForm">
-            <label for="commentName">Nama</label>
-            <input
-              type="text"
-              id="commentName"
-              name="name"
-              placeholder="Masukkan nama kamu"
-              maxlength="50"
-              required
-            >
+    <div class="giscus"></div>
+    <script
+      src="https://giscus.app/client.js"
+      data-repo="septianramadhanmarpaung-ship-it/Punya-septian"
+      data-repo-id="R_kgDOWEUo6A"
+      data-category="General"
+      data-category-id="DIC_kwDOWEUo6M4DMgE3"
+      data-mapping="pathname"
+      data-strict="0"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-input-position="top"
+      data-theme="light"
+      data-lang="id"
+      data-loading="lazy"
+      crossorigin="anonymous"
+      async>
+    </script>
+  </div>
+</section>
 
-            <label for="commentMessage">Komentar</label>
-            <textarea
-              id="commentMessage"
-              name="comment"
-              placeholder="Tuliskan pertanyaan atau komentarmu..."
-              rows="5"
-              maxlength="1000"
-              required
-            ></textarea>
-
-            <button type="submit" class="button button-primary" disabled>
-              Kirim Komentar
-            </button>
-
-            <p class="comment-notice">
-              Fitur komentar sedang dalam tahap pengembangan.
-              Komentar belum dapat dikirim atau disimpan.
-            </p>
-          </form>
-
-          <div class="comment-display">
-            <h3>Komentar Pengunjung</h3>
-            <p class="empty-comments">
-              Belum ada komentar yang ditampilkan.
-            </p>
-            <div id="commentList"></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- CONTACT -->
     <section class="section contact-section" id="kontak">
