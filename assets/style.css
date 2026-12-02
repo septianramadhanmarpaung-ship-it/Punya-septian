@@ -250,11 +250,11 @@ img {
   background: var(--navy-dark);
 }
 
+
 .hero-background {
   position: absolute;
   inset: 0;
-  background-image:
-    url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85");
+  background-image: url("foto-kampus.jpg");
   background-size: cover;
   background-position: center 45%;
   transform: scale(1.04);
@@ -508,16 +508,16 @@ img {
   background: var(--navy-dark);
 }
 
+
 .campus-image {
   min-height: 470px;
   display: flex;
   align-items: center;
   position: relative;
   overflow: hidden;
-  background-image:
-    url("https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=2000&q=85");
+  background-image: url("foto-kampus.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center 45%;
 }
 
 .campus-shade {
